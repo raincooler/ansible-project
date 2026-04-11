@@ -1,0 +1,9 @@
+- name: 開発環境構築
+  hosts: localhost
+  become: yes #管理者権限で実行
+  tasks:
+    - name: Gitをインストールされている状態にする
+      ansible.builtin.apt:
+        name: git
+        state: present #存在する状態を指定
+        update_cache: yes #インストールする前に apt update を実行する

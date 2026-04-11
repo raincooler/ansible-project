@@ -1,0 +1,7 @@
+- name: Ansible Test Playbook
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Display hello message
+      debug:
+        msg: "Ansible環境の構築が完了しました！"
